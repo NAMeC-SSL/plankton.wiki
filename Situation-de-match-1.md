@@ -32,7 +32,6 @@ Il faut qu’il soit possible de tester les situations suivantes pour le tir :
 
 Il faut qu’il soit possible de tester les situations suivantes pour tester le goal :
 - La balle arrive droit le goal (0°), depuis la droite (45°) du goal ou la gauche (-45°) du goal
-- La balle est en mouvement et le robot doit toujours la suivre.
 
 ## Résultats
 
