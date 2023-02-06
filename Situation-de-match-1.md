@@ -28,7 +28,7 @@ Il faut qu’il soit possible de tester les situations suivantes pour le tir :
 - La balle est à 0,5m, 1m, 1,5m, 2m du but
 - La balle est devant le goal (0°), à droite (45°) ou à gauche (-45°) du goal
 
-### Goal 
+### Goal
 
 Il faut qu’il soit possible de tester les situations suivantes pour tester le goal :
 - La balle arrive droit le goal (0°), depuis la droite (45°) du goal ou la gauche (-45°) du goal
